@@ -112,9 +112,11 @@ On a slow connection Codex can quit by itself with `account/read failed during T
 ### Closing and stopping
 
 * Kill on a CLI tab takes up to about 2 seconds longer than on a plain shell, because the CLI is given the chance to quit normally. What the CLI started is ended at once.
-* Closing cannot reach inside WSL. A Linux program started with `nohup` or `&` in a WSL tab can outlive the tab. Usage in a WSL tab shows only the WSL launcher.
-* A program that deliberately leaves its starter's job (some updaters do) is followed only while the chain of programs that started it is still running.
-* If TermDeck's own process is ended from Task Manager, its tabs' programs are left as they are.
+* Closing cannot reach inside WSL. A Linux program started with `nohup` or `&` inside a WSL tab can outlive the tab. Usage in a WSL tab shows only the WSL launcher. What Linux uses is shown as the **WSL VM** beside the PC totals, because the VM is shared by all distros and cannot be split between tabs. TermDeck never ends the WSL VM.
+* A program started through WMI or the Task Scheduler is started by Windows, not by the tab, so it is not counted in the tab or ended with it.
+* If TermDeck itself crashes or is ended from Task Manager, its crash guard (the second, hidden `TermDeck.exe`) ends its tabs' programs at once, with no grace period. Conversations resume as usual. If the guard itself is ended first ("End process tree" on TermDeck), that protection is gone.
+* Closing, Kill or an update on a Claude Code that started only seconds ago waits until it is about 12 seconds old (at most 20 seconds), so Claude does not count it as a failed start. See [Usage and Emergency Stop](Usage-and-Emergency-Stop#how-it-ends-things).
+* If a disk stops answering (a sleeping network drive, a failing disk), the CLIs' status shows what was last read until the disk is back. Usage, the process list and Kill keep working.
 * **Low priority** helps with processor load only.
 
 ### Shells and quoting
@@ -139,7 +141,7 @@ On a slow connection Codex can quit by itself with `account/read failed during T
 
 * Pasted images pile up in `data\pastes\`. Nothing cleans them up.
 * One copy runs per data folder. The same portable folder cannot be opened twice.
-* TermDeck finds the CLIs' sessions in the default folders under `%USERPROFILE%`. A CLI set up to keep its sessions elsewhere is not found.
+* TermDeck finds the CLIs' sessions in the default folders under `%USERPROFILE%`, or where `CLAUDE_CONFIG_DIR` or `CODEX_HOME` points. A folder set any other way is not found.
 
 ### Platform
 

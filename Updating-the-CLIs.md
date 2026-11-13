@@ -39,6 +39,8 @@ Someone on Claude Code's slower **stable** channel is treated as up to date on t
 
 If an update fails, read the output in the panel. You can also run the same command in a tab.
 
+If you close TermDeck while an update is running, it asks first (**An update is still running**), because stopping an installer half way can leave the CLI broken. **Close anyway** lets the updater finish by itself in the background. A version check, by contrast, is simply ended.
+
 ## Open sessions
 
 If the CLI is open in tabs, pressing **Update** opens a dialog (for example **Update Claude Code**) that asks what to do with them:

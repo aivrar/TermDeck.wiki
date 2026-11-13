@@ -10,7 +10,7 @@ The CLIs keep their conversations in their own folders. TermDeck keeps **no copy
 | Codex | The rollout files in `%USERPROFILE%\.codex\sessions\YYYY\MM\DD\rollout-…-<id>.jsonl`. |
 | Grok | `%USERPROFILE%\.grok\sessions\<folder>\<id>\` (including `events.jsonl` and `chat_history.jsonl`) and `%USERPROFILE%\.grok\active_sessions.json`, Grok's own list of running sessions. |
 
-TermDeck looks in these default folders under your user profile. If a CLI is set up to keep its sessions somewhere else, TermDeck does not find them.
+TermDeck looks in these default folders under your user profile. If Claude Code or Codex is set to keep its files elsewhere with its own variable (`CLAUDE_CONFIG_DIR` or `CODEX_HOME`, set for your user before TermDeck starts), TermDeck looks there instead. A folder set any other way is not found.
 
 Session files are looked at every 4 seconds, and every second for 15 seconds after you press Enter in a CLI tab. A file is read again only when its size or time changes, so a large folder of old sessions does not slow the app down.
 
@@ -59,7 +59,7 @@ How big sessions are handled:
 History shows **this tab's conversation, or nothing**:
 
 * A tab that has a conversation of its own is looked up by that conversation's id. If no file with that id exists, because nothing has been said yet or the file was deleted, the view says so and names the id. It does not show a different conversation from the same folder.
-* A tab with no conversation yet shows the newest conversation of its folder. If there is none, the view says that no session file was found for the folder.
+* A tab whose conversation has not been identified yet (usually a CLI that was only just started, before anything was said) shows nothing and says so. It does not guess with the newest conversation of the folder, which could be another tab's. Past conversations of the folder are listed under **Open…**.
 
 ## After a restart
 
