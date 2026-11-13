@@ -2,7 +2,7 @@
 
 ## Pasting
 
-Paste with **Ctrl+V** or **Shift+Insert**. If nothing is selected, **right-click** pastes too. TermDeck reads the clipboard only at the moment you paste.
+Paste with **Ctrl+V** or **Shift+Insert**. If nothing is highlighted, **right-click** pastes too (with something highlighted it inserts that instead, see [Copying](#copying)). TermDeck reads the clipboard only at the moment you paste.
 
 What gets pasted depends on what is on the clipboard, checked in this order:
 
@@ -58,13 +58,20 @@ In a CLI's input box, quotes are added only when the path contains a blank or on
 
 ## Copying
 
+**Highlighting copies.** Drag over text: the moment you let go of the mouse button, it is on the clipboard. It stays highlighted.
+
+**Right-click puts text into the input**, at the cursor, without pressing Enter: the highlighted text if there is one, otherwise what is on the clipboard. So to quote part of an answer back to the CLI: highlight it, right-click, type your question, Enter.
+
 | Keys | Does |
 |---|---|
+| Highlight with the mouse | Copies. |
+| **Right-click** | Inserts the highlighted text, or the clipboard when nothing is highlighted. Nothing is sent. |
 | **Ctrl+C** | Copies **only if text is selected**. Otherwise it goes to the program, as an interrupt. |
 | **Ctrl+Shift+C** | Copies the selection. |
-| **Right-click** | Copies the selection if there is one, otherwise pastes. |
 
-If a CLI has taken over the mouse, a plain right-click goes to the CLI. Hold **Shift** while right-clicking to use TermDeck's own copy and paste.
+**This works the same in a CLI that has taken over the mouse**, such as Claude Code's full-screen view. A drag always highlights with TermDeck's own selection. The CLI still gets a plain click (no drag) and the mouse wheel. The right mouse button is always TermDeck's.
+
+A program can also put text on the clipboard itself, with the standard OSC 52 code. TermDeck accepts text to copy this way, and never lets a program read the clipboard.
 
 ## New line without sending
 

@@ -42,7 +42,7 @@ The size ranges from 8 to 32.
 | **Ctrl+C** | Copy **only if text is selected**. Otherwise it goes to the program, as an interrupt. |
 | **Ctrl+Shift+C** | Copy. |
 | **Shift+Enter** | New line without sending, in Claude Code, Codex and Grok. |
-| **Right-click** | Copy the selection, or paste when nothing is selected. If the CLI has taken over the mouse, use **Shift+right-click**. |
+| **Right-click** | Insert the highlighted text into the input (not sent), or paste when nothing is highlighted. Highlighting itself copies, also in a CLI that has taken over the mouse (it still gets plain clicks and the wheel). |
 
 ## Stopping a tab
 
