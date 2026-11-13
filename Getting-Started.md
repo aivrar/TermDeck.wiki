@@ -47,7 +47,7 @@ The very first start opens one PowerShell tab in your user folder. The window ha
 
 After the first start, TermDeck opens the tabs you left, in their order. If you close every tab, the next start shows an empty window with a **+ New session** button.
 
-Drag the edge of a side panel to resize it. The window's size and position are remembered. The position is restored only if that monitor is still connected.
+Drag the edge of a side panel, or the line between two panes, to resize it. **Reset sizes** (bottom left) puts them all back. The window's size and position are remembered. The position is restored only if that monitor is still connected.
 
 ## Making a new session
 

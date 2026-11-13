@@ -19,8 +19,8 @@
 
 | Area | What it is |
 |---|---|
-| Left panel | One row per session, plus **Open…**, **+ New**, **Updates**, **Settings**, the pane buttons **1 2 3** and the zoom control. Drag its edge to resize it. |
-| Panes | One to three terminals shown at once. |
+| Left panel | One row per session, plus **Open…**, **+ New**, **Updates**, **Settings**, the pane buttons **1 2 3**, **Reset sizes** and the zoom control. Drag its edge to resize it. |
+| Panes | One to three terminals shown at once. Drag the line between two panes to resize them. |
 | Quick bar | One-click snippets under the panes. See [Snippets and Quick Bar](Snippets-and-Quick-Bar). |
 | Library panel | All snippets, searchable. Collapsible. Drag its edge to resize it. |
 
@@ -70,7 +70,15 @@ For how TermDeck tells you about a finished or waiting session when you are not 
 
 The buttons **1 2 3** at the bottom left of the panel set how many terminals are shown at once. Every pane shows its number at the left of its header when two or more panes are shown. The arrangement of tabs in panes is kept over a restart.
 
-Panes have equal sizes. Adjustable pane widths are not available in this version.
+### Resizing panes
+
+Panes start out equal. **Drag the line between two panes** to move it: left and right when they are side by side, up and down when they are stacked. Only the two panes on either side of that line change, and each terminal and its program take the new size. A pane cannot be made smaller than about 160 pixels wide or 90 pixels tall. The line lights up blue when the mouse is on it.
+
+* **Double-click a line** to make all panes equal again.
+* Sizes are kept separately for side by side and stacked, so turning the monitor does not undo either one. They are kept over a restart.
+* Changing the number of panes (**1 2 3**) starts them equal again.
+
+**Reset sizes**, at the bottom left of the panel, puts everything back to how it starts: the left panel, the library panel and the panes.
 
 ### Side by side or stacked
 
