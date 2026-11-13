@@ -7,7 +7,7 @@ TermDeck is a Tauri 2 app: a Rust backend and a web front end drawn with xterm.j
 | Needed | Notes |
 |---|---|
 | Windows 10 or 11, 64-bit | TermDeck is Windows-only. |
-| Node.js and npm | Version 24 was used for 0.1.0 to 0.1.2. |
+| Node.js and npm | Version 24 was used for 0.1.0 to 0.1.3. |
 | Rust, stable toolchain, MSVC target | `stable-x86_64-pc-windows-msvc`. Install with `rustup`. |
 | Visual Studio Build Tools | With the **Desktop development with C++** workload (the MSVC compiler and a Windows SDK). |
 | WebView2 runtime | Needed to run the app. Built into Windows 11. |

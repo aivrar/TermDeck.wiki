@@ -58,9 +58,9 @@ In a CLI's input box, quotes are added only when the path contains a blank or on
 
 ## Copying
 
-**Highlighting copies.** Drag over text: the moment you let go of the mouse button, it is on the clipboard. It stays highlighted.
+**Highlighting copies.** Drag over text: the moment you let go of the mouse button, it is on the clipboard, and a small **Copied** tag shows by the mouse for a second. The text stays highlighted until you click, type, scroll or right-click.
 
-**Right-click puts text into the input**, at the cursor, without pressing Enter: the highlighted text if there is one, otherwise what is on the clipboard. So to quote part of an answer back to the CLI: highlight it, right-click, type your question, Enter.
+**Right-click puts text into the input**, at the cursor, without pressing Enter: the highlighted text if there is one, otherwise what is on the clipboard. It inserts exactly what was copied, even if the CLI has redrawn the screen under the highlight since. So to quote part of an answer back to the CLI: highlight it, right-click, type your question, Enter.
 
 | Keys | Does |
 |---|---|
@@ -69,7 +69,7 @@ In a CLI's input box, quotes are added only when the path contains a blank or on
 | **Ctrl+C** | Copies **only if text is selected**. Otherwise it goes to the program, as an interrupt. |
 | **Ctrl+Shift+C** | Copies the selection. |
 
-**This works the same in a CLI that has taken over the mouse**, such as Claude Code's full-screen view. A drag always highlights with TermDeck's own selection. The CLI still gets a plain click (no drag) and the mouse wheel. The right mouse button is always TermDeck's.
+**This works the same in a CLI that has taken over the mouse**, such as Claude Code's full-screen view. A drag always highlights with TermDeck's own selection. The CLI still gets a plain click (no drag) and the mouse wheel. While something is highlighted, plain mouse movement is not passed to the CLI, so the highlight does not disappear when you move the mouse. The right mouse button is always TermDeck's.
 
 A program can also put text on the clipboard itself, with the standard OSC 52 code. TermDeck accepts text to copy this way, and never lets a program read the clipboard.
 
