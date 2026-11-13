@@ -145,7 +145,7 @@ On a slow connection Codex can quit by itself with `account/read failed during T
 
 ### Platform
 
-TermDeck 0.1.0 has been run on Windows 10 only. Windows 11 and a PC without the CLIs installed have not been tried. If something differs for you, please report it.
+TermDeck 0.1.0 and 0.1.1 have been run on Windows 10 only. Windows 11 and a PC without the CLIs installed have not been tried. If something differs for you, please report it.
 
 ## Not in this version
 

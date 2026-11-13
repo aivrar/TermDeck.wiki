@@ -6,7 +6,7 @@ Each CLI runs unchanged in a real terminal, so it looks and behaves as it does a
 
 ![TermDeck with three panes: Claude Code, Codex and Grok working, and the session list on the left](images/hero.png)
 
-Version 0.1.0 · Windows 10 and 11, 64-bit · MIT licence · No installer: unzip and run.
+Version 0.1.1 · Windows 10 and 11, 64-bit · MIT licence · No installer: unzip and run.
 
 ## Download
 
